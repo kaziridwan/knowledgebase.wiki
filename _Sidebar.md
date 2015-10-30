@@ -2,8 +2,8 @@
 - [Web]()
  - [Frontend]()
  - [Backend]()
-- [Mobile]
+- [Mobile]()
  - [Hybrid]()
   - [Ionic Framework]()
-- [Game Development]
+- [Game Development]()
  - [Unreal Engine]()
