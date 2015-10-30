@@ -1,5 +1,8 @@
 - Home
 - [Web](sometihng)
-    -asdf
+ - [Frontend]
+ - [Backend]
 - Mobile
+ - Hybrid
+  - Ionic
 - Game Dev
