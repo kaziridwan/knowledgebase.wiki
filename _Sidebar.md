@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](https://github.com/kaziridwan/knowledge-base/wiki)
 - [Web]()
  - [Frontend]()
  - [Backend]()
