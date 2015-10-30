@@ -1,8 +1,8 @@
 - Home
 - [Web](sometihng)
- - [Frontend]
- - [Backend]
+ - [Frontend]()
+ - [Backend]()
 - Mobile
- - Hybrid
-  - Ionic
+ - [Hybrid]()
+  - [Ionic Framework]90
 - Game Dev
