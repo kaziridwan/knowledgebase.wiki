@@ -1,5 +1,5 @@
-- [Home](https://github.com/kaziridwan/knowledge-base/wiki)
-- [Web](https://github.com/kaziridwan/knowledge-base/wiki/Web-Development)
+- [Home](https://github.com/kaziridwan/knowledgebase/wiki)
+- [Web](https://github.com/kaziridwan/knowledgebase/wiki/Web-Development)
  - [Frontend]()
  - [Backend]()
 - [Mobile]()
