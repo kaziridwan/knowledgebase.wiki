@@ -10,7 +10,7 @@ My Experience in Web Development is following
        - Jekyll
 - *Frontend*
   - HTML5
-  - CSS, SCSS (new Sass)
+  - CSS, SCSS (Sass)
   - JS
     - Libraries
       - JQuery
