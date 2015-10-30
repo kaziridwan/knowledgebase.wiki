@@ -3,11 +3,11 @@ My Experience in Web Development is following
 - *Backend*
  - PHP
   - Frameworks
-   - Laravel
-   - Codeigniter
+    - Laravel
+    - Codeigniter
   - CMS
-   - Wordpress
-   - Jekyll
+    - Wordpress
+    - Jekyll
 - *Frontend*
   - HTML5
   - CSS, SCSS (new Sass)
