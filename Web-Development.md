@@ -1,0 +1,25 @@
+My Experience in Web Development is following
+
+- *Backend*
+ - PHP
+  - Frameworks
+   - Laravel
+   - Codeigniter
+  - CMS
+   - Wordpress
+   - Jekyll
+- *Frontend*
+  - HTML5
+  - CSS, SCSS (new Sass)
+  - JS
+   - Libraries
+    - JQuery
+   - Frameworks
+    - AngularJS
+    - ~~ReactJS~~
+- APIs
+ - Social Network : Facebook, Twitter, Google+, LinkedIn
+ - Mailing : Mailchimp
+ - Payments : Stripe, Paypal
+ - CRM : Salesforce
+ - Geolocation : Google Maps
