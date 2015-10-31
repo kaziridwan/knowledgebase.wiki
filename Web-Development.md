@@ -1,13 +1,4 @@
 My Experience in Web Development is following
-
-- *Backend*
- - PHP
-    - Frameworks
-       - Laravel
-       - Codeigniter
-    - CMS
-       - Wordpress
-       - Jekyll
 - *Frontend*
   - HTML5
   - CSS3, SCSS (Sass)
@@ -17,6 +8,15 @@ My Experience in Web Development is following
     - Frameworks
       - AngularJS
       - ~~ReactJS~~
+
+- *Backend*
+ - PHP
+    - Frameworks
+       - Laravel
+       - Codeigniter
+    - CMS
+       - Wordpress
+       - Jekyll
 - APIs
  - Social Network : Facebook, Twitter, Google+, LinkedIn
  - Mailing : Mailchimp
