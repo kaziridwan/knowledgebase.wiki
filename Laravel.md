@@ -40,4 +40,5 @@ Following are the boilerplate that I use for MVC in laravel. I also intend to ma
 
 
 
+
     
