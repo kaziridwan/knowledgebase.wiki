@@ -5,5 +5,10 @@ Laravel is an amazing framework, inspired by ruby on rails, it shows how the web
 
 **Installation**
 1. Install [composer](https://getcomposer.org/doc/00-intro.md#globally)
- `curl -sS https://getcomposer.org/installer | php
-mv composer.phar /usr/local/bin/composer`
+
+    curl -sS https://getcomposer.org/installer | php
+    mv composer.phar /usr/local/bin/composer`
+2. Install laravel
+    composer global require "laravel/installer=~1.1"
+3.
+    
