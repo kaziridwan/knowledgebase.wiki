@@ -8,11 +8,12 @@ Laravel is an amazing framework, inspired by ruby on rails, it shows how the web
 
 1. Install [composer](https://getcomposer.org/doc/00-intro.md#globally)
 
-    curl -sS https://getcomposer.org/installer | php
+    `curl -sS https://getcomposer.org/installer | php
     mv composer.phar /usr/local/bin/composer`
 2. Install laravel
 
-    composer global require "laravel/installer=~1.1"
+    `composer global require "laravel/installer=~1.1"`
+
 2.1 Install [xampp](https://www.apachefriends.org/download.html) (*if you haven't*)
 
 3. Include composer in the $PATH
@@ -22,9 +23,9 @@ in the .bash_profile add the following lines
 
 4. now cd in the *htdocs* folder of xampp, and do,
 
-`laravel new myapp`
+    `laravel new myapp`
 
-_And you're done!!!_
+   _And you're done!!!_
 
 
     
