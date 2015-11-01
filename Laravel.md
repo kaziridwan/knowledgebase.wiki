@@ -14,7 +14,7 @@ Laravel is an amazing framework, inspired by ruby on rails, it shows how the web
 
     `composer global require "laravel/installer=~1.1"`
 
-2.1 Install [xampp](https://www.apachefriends.org/download.html) (*if you haven't*)
+    (Optional) Install [xampp](https://www.apachefriends.org/download.html) (*if you haven't*)
 
 3. Include composer in the $PATH
 in the .bash_profile add the following lines
