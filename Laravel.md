@@ -27,5 +27,17 @@ in the .bash_profile add the following lines
 
    _And you're done!!!_
 
+---
+
+**Getting Along with MVC...**
+
+Following are the boilerplate that I use for MVC in laravel. I also intend to make a shell script to generate these files.
+
+1. in routes.php, add the following line :
+
+    ` Routes::resource("EntityName");`
+
+
+
 
     
