@@ -28,21 +28,23 @@ in the .bash_profile add the following lines
    _And you're done!!!_
 
 ---
+**Configuration**
 
+---
 **Getting Along with CRUD in MVC...**
 
 Following are the boilerplate that I use for MVC in laravel. I also intend to make a shell script to generate these files.
 
+in brief `routes > schema > model > controller > view`
+
 1. in routes.php, add the following line :
 
-    ` Routes::resource("EntityName");`
-2. Schema
+   `Routes::resource("EntityName");`
+2. Schema (migration)
+   `php artisan make:migration create_entities_table --create=entities`
 3. Model
+   `php artisan make:model User`
 4. Controller
+   `php artisan make:controller EntityController`
 5. View
-
-
-
-
-
-    
+   // need to create the specific views
